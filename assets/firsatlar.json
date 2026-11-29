@@ -1,6 +1,6 @@
 {
  "v": 1,
- "at": 1795895869262,
+ "at": 1795984055300,
  "kaynak": "pharmevo-firsat-botu",
  "items": [
   {
@@ -42,30 +42,6 @@
    "src": "Türkiye Bilimsel ve Teknolojik Araştırma Kurumu",
    "ts": 1791442800000,
    "cat": "hibe"
-  },
-  {
-   "title": "TEKNOFEST Güneydoğu Şanlıurfa’da başladı! Ulaşım, etkinlik takvimi ve bilmeniz gerekenler",
-   "sum": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxPbUJRQURERjI5aWwxeEtVc2dLNHV2dTdrTW8zZFNRYVl6YnY0SXE5ak0xVXoxZjR0S3cwVnIwZkpxZ21TeFpXZXRmd1VQNWs0cGxWRGJBQ2xoUUxrSXR3OVVjenlXYkxRdzJWLV85QU9sM25BaUNwOXpjeU5BRzFCN3NGdkFXQXZMQlRma1lwTUdQVnRhM2F5WkRhVT",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbUJRQURERjI5aWwxeEtVc2dLNHV2dTdrTW8zZFNRYVl6YnY0SXE5ak0xVXoxZjR0S3cwVnIwZkpxZ21TeFpXZXRmd1VQNWs0cGxWRGJBQ2xoUUxrSXR3OVVjenlXYkxRdzJWLV85QU9sM25BaUNwOXpjeU5BRzFCN3NGdkFXQXZMQlRma1lwTUdQVnRhM2F5WkRhVThHaFBt?oc=5",
-   "src": "A Haber",
-   "ts": 1790751600000,
-   "cat": "yarisma"
-  },
-  {
-   "title": "TEKNOFEST Coşkusu, Gösterilerle Başladı: Şanlıurfalılar Akın Etti",
-   "sum": "TEKNOFEST Coşkusu, Gösterilerle B",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wakJyYWptTDhwSEE3X1RxajRUakpaWkJ1V2FvWjNzQWl2cVdFTjBSOHhVSTJ3MktUVkFTb2tCLXFpRFFvNHFYZDNVNGtOTXV2Q1VjUWxhWmIwYkFTT0JpTFBoejA0N2JhZ3ZsZ2lST3Y5QQ?oc=5",
-   "src": "Urfadasın",
-   "ts": 1790751600000,
-   "cat": "yarisma"
-  },
-  {
-   "title": "TEKNOFEST Güneydoğu heyecanı başladı",
-   "sum": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxOZjlDRmtYSmhyOVlYRXRxR2pKdGU3QllwbXBGaFRFY3JtSXB3VWRxNFdCV1ZzQ1BLSW1xNHBSZHM0VnphNFZPWWlrQnlrZTlKbEF3dFpDOWg4QjhZaUt0TDhMUEprNHh4OGRTRTFUUzh2WndlWDR4Q3RySHphRWNIUFZmNVhRM0RlSW95R3hWVWplMUdKbkJkbW5Ddw",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZjlDRmtYSmhyOVlYRXRxR2pKdGU3QllwbXBGaFRFY3JtSXB3VWRxNFdCV1ZzQ1BLSW1xNHBSZHM0VnphNFZPWWlrQnlrZTlKbEF3dFpDOWg4QjhZaUt0TDhMUEprNHh4OGRTRTFUUzh2WndlWDR4Q3RySHphRWNIUFZmNVhRM0RlSW95R3hWVWplMUdKbkJkbW5Ddw?oc=5",
-   "src": "TRT Haber",
-   "ts": 1790751600000,
-   "cat": "yarisma"
   }
  ]
 }
