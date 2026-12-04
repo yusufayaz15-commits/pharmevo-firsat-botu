@@ -1,6 +1,6 @@
 {
  "v": 1,
- "at": 1796370766654,
+ "at": 1796417121537,
  "kaynak": "pharmevo-firsat-botu",
  "items": [
   {
@@ -10,6 +10,14 @@
    "src": "Merhaba Yozgat Gazetesi",
    "ts": 1794566760000,
    "cat": "hibe"
+  },
+  {
+   "title": "Milli Teknoloji Hamlesi’nde Yeni Perde: TEKNOFEST Girişim Programı 2026 Başvuruları Başladı!",
+   "sum": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYkRlLTNaUzJnVzZWSk12QUVSejVlbm1LdUNmTE11VTQxTk9aNFlTaUdfS3FYN0JtY1gwcTN3clNraWhkWm5vbllXR3ZVZ1VTNExUeHRQWXBzSkdSX1hka1VNYmRxTGJnY0RoNUpQTXFmZE1hVFctZjNjOU5OX1NSVzRtSjc3VTdER3h3dmpOMjZOVHJjVXkyRlFTRF",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYkRlLTNaUzJnVzZWSk12QUVSejVlbm1LdUNmTE11VTQxTk9aNFlTaUdfS3FYN0JtY1gwcTN3clNraWhkWm5vbllXR3ZVZ1VTNExUeHRQWXBzSkdSX1hka1VNYmRxTGJnY0RoNUpQTXFmZE1hVFctZjNjOU5OX1NSVzRtSjc3VTdER3h3dmpOMjZOVHJjVXkyRlFTRFhrVndMelIzN2R0ekpZeEJfNUFhWkp2QTFEeDUzc2dnWklLYmc?oc=5",
+   "src": "Bilim Şenliği",
+   "ts": 1794264371000,
+   "cat": "kulucka"
   },
   {
    "title": "2247-C Stajyer Araştırmacı Burs Programı (STAR) 2026 Yılı 2. Dönem STAR Lisans ve STAR Öğretmen Çağrıları Açıldı",
