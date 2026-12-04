@@ -1,6 +1,6 @@
 {
  "v": 1,
- "at": 1796281633232,
+ "at": 1796370766654,
  "kaynak": "pharmevo-firsat-botu",
  "items": [
   {
@@ -12,18 +12,10 @@
    "cat": "hibe"
   },
   {
-   "title": "Milli Teknoloji Hamlesi’nde Yeni Perde: TEKNOFEST Girişim Programı 2026 Başvuruları Başladı!",
-   "sum": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYkRlLTNaUzJnVzZWSk12QUVSejVlbm1LdUNmTE11VTQxTk9aNFlTaUdfS3FYN0JtY1gwcTN3clNraWhkWm5vbllXR3ZVZ1VTNExUeHRQWXBzSkdSX1hka1VNYmRxTGJnY0RoNUpQTXFmZE1hVFctZjNjOU5OX1NSVzRtSjc3VTdER3h3dmpOMjZOVHJjVXkyRlFTRF",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYkRlLTNaUzJnVzZWSk12QUVSejVlbm1LdUNmTE11VTQxTk9aNFlTaUdfS3FYN0JtY1gwcTN3clNraWhkWm5vbllXR3ZVZ1VTNExUeHRQWXBzSkdSX1hka1VNYmRxTGJnY0RoNUpQTXFmZE1hVFctZjNjOU5OX1NSVzRtSjc3VTdER3h3dmpOMjZOVHJjVXkyRlFTRFhrVndMelIzN2R0ekpZeEJfNUFhWkp2QTFEeDUzc2dnWklLYmc?oc=5",
-   "src": "Bilim Şenliği",
-   "ts": 1794264371000,
-   "cat": "kulucka"
-  },
-  {
    "title": "2247-C Stajyer Araştırmacı Burs Programı (STAR) 2026 Yılı 2. Dönem STAR Lisans ve STAR Öğretmen Çağrıları Açıldı",
    "sum": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQ1dYX3lEbXhkUURldUF0Sko4NHNETFFNSE1mVlNRemxHUWNCSXQ1UGVHMkprYXdtZEdlN1B3cXhkYVFKTHhyeGJ5dnJiVUlCNHJDbk1QRVhnUHozX1ViSkdpSVVoWUR2OUxFQ1Qtd3VGS281NVdETVNuaXEwcDVCelZzaDUwbDNQMmVOUEdreFYtR1g2NlJaLUtwQX",
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQ1dYX3lEbXhkUURldUF0Sko4NHNETFFNSE1mVlNRemxHUWNCSXQ1UGVHMkprYXdtZEdlN1B3cXhkYVFKTHhyeGJ5dnJiVUlCNHJDbk1QRVhnUHozX1ViSkdpSVVoWUR2OUxFQ1Qtd3VGS281NVdETVNuaXEwcDVCelZzaDUwbDNQMmVOUEdreFYtR1g2NlJaLUtwQXFyLVZaXzF4MW5kVlppcGFDWFFJS1lLOVZpenJTdlVJcHBNOFY5ckFzYjFmSFBYalAwWFIyRGM4RlZrd1Budw?oc=5",
-   "src": "Türkiye Bilimsel ve Teknolojik Araştırma Kurumu",
+   "src": "TÜBİTAK",
    "ts": 1793606400000,
    "cat": "hibe"
   },
@@ -55,7 +47,7 @@
    "title": "2247–A Ulusal Lider Araştırmacılar Programı ve 2247–D Ulusal Genç Liderler Programı 2026 Yılı Çağrıları Açıldı",
    "sum": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZXA2MFRVenFJRkFsV1kybWd6a3B5YW5OZVRQOFNYSUFYVjRvWDhlelhwb3NPUENzd2QyM0x5ZFBYLTJyaWRzTVg0akdnZzlmdlFzMVJoVG9YYm1NNGM2QUQtRGNKenktWlZMWHdHb0E3TGNBc3lGNDhKRHlUSVI4MmJRVUYxNUJrb1NKNmU1aW9BT1kyajNIUHh3OU",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZXA2MFRVenFJRkFsV1kybWd6a3B5YW5OZVRQOFNYSUFYVjRvWDhlelhwb3NPUENzd2QyM0x5ZFBYLTJyaWRzTVg0akdnZzlmdlFzMVJoVG9YYm1NNGM2QUQtRGNKenktWlZMWHdHb0E3TGNBc3lGNDhKRHlUSVI4MmJRVUYxNUJrb1NKNmU1aW9BT1kyajNIUHh3OUFyWE9FT2ZZeHVYME4wS2dHZ1hJXzQ1OVYtSDRjY0ZGRGZ0cEpCQmlSbW9wVlhwZDVXSXpiUy1oazFIVHk?oc=5",
-   "src": "Türkiye Bilimsel ve Teknolojik Araştırma Kurumu",
+   "src": "TÜBİTAK",
    "ts": 1791442800000,
    "cat": "hibe"
   }
