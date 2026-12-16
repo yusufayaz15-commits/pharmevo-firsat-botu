@@ -1,6 +1,6 @@
 {
  "v": 1,
- "at": 1797328923607,
+ "at": 1797400479103,
  "kaynak": "pharmevo-firsat-botu",
  "items": [
   {
@@ -42,6 +42,14 @@
    "src": "Sağlık Aktüel",
    "ts": 1793606400000,
    "cat": "hibe"
+  },
+  {
+   "title": "Milli Teknoloji Hamlesi Şanlıurfa’da: TEKNOFEST 2026 İçin Geri Sayım Başladı!",
+   "sum": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxNRVBRMUp2V1Q1QTNfdEpwRm55ZzRYN0lXS1Q1YnFUdEdWYXZHei1uY2R0ZnFXeGZTNGVFdW5PQ0dGSjVJcnltYW9oVnRPdEk3SlhtWTJ6X1JidEVEc1U1RVcxNW1JVXYtd1pDLW1LdHhwbjVGQUNqVGZhUVVKWVhFbWhrRFNXdVM2Z3l2UUJhbFprcXNBU3l0RW1ZUm",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRVBRMUp2V1Q1QTNfdEpwRm55ZzRYN0lXS1Q1YnFUdEdWYXZHei1uY2R0ZnFXeGZTNGVFdW5PQ0dGSjVJcnltYW9oVnRPdEk3SlhtWTJ6X1JidEVEc1U1RVcxNW1JVXYtd1pDLW1LdHhwbjVGQUNqVGZhUVVKWVhFbWhrRFNXdVM2Z3l2UUJhbFprcXNBU3l0RW1ZUmZLU3JPSVJORDdSZllFNmdT?oc=5",
+   "src": "Bilim Şenliği",
+   "ts": 1793390314000,
+   "cat": "yarisma"
   }
  ]
 }
